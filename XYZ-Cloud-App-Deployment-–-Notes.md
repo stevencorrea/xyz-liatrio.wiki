@@ -23,8 +23,8 @@ Is the single command requirement intended to be a sort of wrapper script for th
 What is the best tool to orchestrate the deployment process? GitHub Actions? 
 
 ### Stretch Goals
-Create a feature that can be deployed at the time of demo, then rolled back
-No local environment at all?
+* Create a feature that can be deployed at the time of demo, then rolled back
+* No local environment at all?
 
 ### Steps
 1. Create AWS Account, add keys as GH secret
@@ -32,6 +32,14 @@ No local environment at all?
 1. Provision encrypted s3 bucket for state file
 1. Store bucket credentials as GH secret
 1. Wire up GH Action to TF init/plan
-1. Define cluster 
+1. Define cluster in TF
+1. Create cluster on merge (note duration)
+1. Comment out cluster, test destroy (note duration) and recreate
+1. Add GH action for deployment into cluster
+1. Deploy the app
+1. Add linting and testing (tfsec/sonar?)
+1. Document secrets etc for environment replication
+1. Test documentation by forking repo and testing
+
 
 
