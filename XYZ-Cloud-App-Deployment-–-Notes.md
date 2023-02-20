@@ -41,5 +41,14 @@ What is the best tool to orchestrate the deployment process? GitHub Actions? Arg
 1. Document secrets etc for environment replication
 1. Test documentation by forking repo and testing
 
+### Timeline
+Feb 20 - AM – No code, plan out and pseudocode env (this doc)
+PM – Get environments set up, start writing app
 
+Feb 21 – AM – Build out Environment, Actions Pipelines
+PM – Testing, Documentation, Presentation
+
+Feb 22 – AM – Clean up, Test again, Ready to present
+
+Presentation TBD
 
