@@ -15,12 +15,12 @@ XYZ is an on-prem shop that exhibits many of the problems we’ve all faced runn
 * Automated tests to validate the environment
 
 ## Considerations
-I will need to build an app to serve this response. I am going to err on the side of keeping this project as simple as possible so I will likely utilize Python and Flask for the actual app itself. I will use AWS and Terraform to provision the infrastructure itself. I will need a way to check the state of the infra to know when the cluster is ready and available to deploy the app to. I will then need a process to deploy and test it. 
+I will need to build an app to serve this response. I am going to err on the side of keeping this project as simple as possible so I will likely utilize Python/Nodejs for the actual app itself... Since the task specifies that the app must be deployed to k8s, I won't just use an API Gateway or just have a [web server return the payload as a response](https://gist.github.com/simlegate/75b18359316cc33d8e20).  I will use AWS and Terraform to provision the infrastructure itself. I will need a way to check the state of the infra to know when the cluster is ready and available to deploy the app to. I will then need a process to deploy and test it. 
 
 ### Questions
 Is the single command requirement intended to be a sort of wrapper script for the infra provisioning + code deployment?
 
-What is the best tool to orchestrate the deployment process? GitHub Actions? 
+What is the best tool to orchestrate the deployment process? GitHub Actions? ArgoCD _in_ a GH Action 🤔
 
 ### Stretch Goals
 * Create a feature that can be deployed at the time of demo, then rolled back
