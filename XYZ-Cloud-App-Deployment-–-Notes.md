@@ -1,0 +1,37 @@
+
+# XYZ Cloud App Deployment
+
+## Overview
+XYZ is an on-prem shop that exhibits many of the problems we’ve all faced running on prem infrastructure. This document serves as a reference for the solution Liatrio will build and deploy for them.
+
+## Requirements
+* REST endpoint that returns a JSON payload of current timestamp and a message
+* App must be deployed into a Kubernetes cluster in a public cloud
+* Provisioning of the cluster and app deployment are defined in code
+* All code to a public repo
+* README w/how to run, what is running and cleanup
+* Single command to launch the environment and deploy app
+* App is portable to other public cloud environments
+* Automated tests to validate the environment
+
+## Considerations
+I will need to build an app to serve this response. I am going to err on the side of keeping this project as simple as possible so I will likely utilize Python and Flask for the actual app itself. I will use AWS and Terraform to provision the infrastructure itself. I will need a way to check the state of the infra to know when the cluster is ready and available to deploy the app to. I will then need a process to deploy and test it. 
+
+### Questions
+Is the single command requirement intended to be a sort of wrapper script for the infra provisioning + code deployment?
+
+What is the best tool to orchestrate the deployment process? GitHub Actions? 
+
+### Stretch Goals
+Create a feature that can be deployed at the time of demo, then rolled back
+No local environment at all?
+
+### Steps
+1. Create AWS Account, add keys as GH secret
+1. Create a simple hello world app
+1. Provision encrypted s3 bucket for state file
+1. Store bucket credentials as GH secret
+1. Wire up GH Action to TF init/plan
+1. Define cluster 
+
+
