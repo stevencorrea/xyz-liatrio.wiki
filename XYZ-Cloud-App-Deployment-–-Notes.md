@@ -26,6 +26,7 @@ What is the best tool to orchestrate the deployment process? GitHub Actions? Arg
 * Create a feature that can be deployed at the time of demo, then rolled back
 * No use of 3rd party tf modules
 * No local environment at all?
+* PR commenter
 
 ### Steps
 1. Create AWS Account, add keys as GH secret
