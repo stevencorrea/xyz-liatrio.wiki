@@ -46,13 +46,18 @@ What is the best tool to orchestrate the deployment process? GitHub Actions? Arg
 ### Timeline
 Feb 20 - AM – No code, plan out and pseudocode env (this doc)
 
-PM – Get accounts set up, start writing app
+         PM – Get accounts set up, start writing app
 
 Feb 21 – AM – Build out Environment, Actions Pipelines
 
-PM – Testing, Documentation, Presentation
+         PM – Testing, Documentation, Presentation
 
-Feb 22 – AM – Clean up, Test again, Ready to present
+Feb 22 – AM – GitHub Actions Pipelines
 
-Presentation TBD
+         PM – Deployment conceptualization, documentation
 
+Feb 23 – AM – Evaluate and implement deployment
+
+         PM – Finalize deployment, Documentation and Presentation
+
+Feb 24 10 AM PT – Present project!
