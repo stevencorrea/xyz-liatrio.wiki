@@ -60,4 +60,4 @@ Feb 23 – AM – Evaluate and implement deployment
 
          PM – Finalize deployment, Documentation and Presentation
 
-Feb 24 10 AM PT – Present project!
+Feb 24 10 AM PT – Present project! Link to [Slide Deck](https://docs.google.com/presentation/d/1W6peR1nmccTJSiWKmPXNyLrmiApSNjXsRaBaLljjNhE/edit?usp=sharing)
